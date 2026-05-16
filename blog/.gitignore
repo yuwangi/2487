@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Builds
+dist/
+build/
+*.log
+coverage/
+.next/
+.cache/
+
+# Editor/OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archives
+*.zip
+
+# Env
+.env
+backend/.env
+frontend/.env
+
